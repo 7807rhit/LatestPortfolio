@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <!-- ============================================================
+         PRIMARY SEO META
+         ============================================================ -->
+    <title>Rohit Sharma - IT Project Manager Portfolio</title>
+    <meta name="description" content="Rohit Sharma - Senior IT Project Manager specializing in Agile methodologies, cloud migration, and digital transformation projects.">
+    <meta name="keywords" content="IT Project Manager, Agile, Scrum, PMP, Cloud Migration, Digital Transformation">
+    <meta name="author" content="Rohit Sharma">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0a0b16" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#eef1f8" media="(prefers-color-scheme: light)">
+    <link rel="canonical" href="https://rohitsharma.dev">
+
+    <!-- ============================================================
+         OPEN GRAPH (Facebook / LinkedIn)
+         ============================================================ -->
+    <meta property="og:title" content="Rohit Sharma - IT Project Manager Portfolio">
+    <meta property="og:description" content="Experienced IT Project Manager with 8+ years delivering complex technical projects with precision & agility.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rohitsharma.dev">
+    <meta property="og:site_name" content="Rohit Sharma">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://i.ibb.co/zh1JRwbT/profile.png">
+    <meta property="og:image:alt" content="Rohit Sharma, IT Project Manager">
+
+    <!-- ============================================================
+         TWITTER CARD
+         ============================================================ -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rohit Sharma - IT Project Manager Portfolio">
+    <meta name="twitter:description" content="Experienced IT Project Manager with 8+ years delivering complex technical projects with precision & agility.">
+    <meta name="twitter:image" content="https://i.ibb.co/zh1JRwbT/profile.png">
+    <meta name="twitter:image:alt" content="Rohit Sharma, IT Project Manager">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E👨‍💻%3C/text%3E%3C/svg%3E">
+
+    <!-- Fonts: preconnect + a single combined, weight-trimmed request -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Hint the browser about the LCP hero image -->
+    <link rel="preload" as="image" href="https://i.ibb.co/zh1JRwbT/profile.png" fetchpriority="high">
+
+    <link rel="stylesheet" href="portfolio.css?v=2">
+
+    <!-- Set the theme before first paint to avoid a flash; mark JS as enabled
+         so progressive-reveal styles only hide content when JS can reveal it. -->
+    <script>
+        (function () {
+            document.documentElement.classList.add('js');
+            try {
+                var saved = localStorage.getItem('portfolio-theme');
+                var theme = saved ? JSON.parse(saved) : 'dark';
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+
+    <!-- ============================================================
+         STRUCTURED DATA (schema.org Person)
+         ============================================================ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Rohit Sharma",
+      "jobTitle": "IT Project Manager",
+      "description": "Senior IT Project Manager specializing in Agile methodologies, cloud migration, and digital transformation projects.",
+      "url": "https://rohitsharma.dev",
+      "image": "https://i.ibb.co/zh1JRwbT/profile.png",
+      "email": "mailto:rohitsharmar877@gmail.com",
+      "telephone": "+91 7018402105",
+      "sameAs": [
+        "https://in.linkedin.com/in/rohit-sharma-itprojectmanager"
+      ],
+      "knowsAbout": [
+        "Agile", "Scrum", "Kanban", "IT Project Management",
+        "Cloud Migration", "Digital Transformation",
+        "Mobile App Development", "Web Development", "Risk Management"
+      ],
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Himachal Pradesh Technical University" },
+        { "@type": "CollegeOrUniversity", "name": "Lovely Professional University" }
+      ],
+      "address": { "@type": "PostalAddress", "addressCountry": "IN" }
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-nav">Skip to main content</a>
+
+    <!-- Scroll progress indicator -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Ambient animated background (aurora mesh + interactive constellation canvas) -->
+    <div class="bg-stage" aria-hidden="true">
+        <div class="bg-aurora"></div>
+        <div class="bg-grid"></div>
+        <canvas class="bg-constellation" id="constellation"></canvas>
+    </div>
+
+    <div class="loading-overlay" id="loadingOverlay" role="status" aria-live="polite">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <header class="header" id="header" role="banner">
+        <nav class="nav-container" role="navigation" aria-label="Main navigation">
+            <a href="#home" class="nav-brand" aria-label="Rohit Sharma — home">
+                <span class="logo">
+                    <span class="logo-icon">RS</span>
+                </span>
+                <span class="brand-name">Rohit Sharma</span>
+            </a>
+
+            <ul class="nav-menu desktop-nav" role="menubar">
+                <li role="none"><a href="#home" class="nav-link" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+                <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+                <li role="none"><a href="#resume" class="nav-link" role="menuitem">Resume</a></li>
+                <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+                    <span class="theme-icon sun-icon" aria-hidden="true">☀️</span>
+                    <span class="theme-icon moon-icon" aria-hidden="true">🌙</span>
+                </button>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobileNav">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+
+            <div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-labelledby="mobile-nav-title">
+                <div class="mobile-nav-content">
+                    <h2 id="mobile-nav-title" class="sr-only">Navigation Menu</h2>
+                    <ul class="mobile-nav-menu" role="menu">
+                        <li role="none"><a href="#home" class="mobile-nav-link" role="menuitem">Home</a></li>
+                        <li role="none"><a href="#about" class="mobile-nav-link" role="menuitem">About</a></li>
+                        <li role="none"><a href="#skills" class="mobile-nav-link" role="menuitem">Skills</a></li>
+                        <li role="none"><a href="#projects" class="mobile-nav-link" role="menuitem">Projects</a></li>
+                        <li role="none"><a href="#resume" class="mobile-nav-link" role="menuitem">Resume</a></li>
+                        <li role="none"><a href="#contact" class="mobile-nav-link" role="menuitem">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- ===================== HERO ===================== -->
+        <section class="hero-section" id="home" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <p class="hero-badge animate-fade-in" data-animation-delay="100">
+                            <span class="badge-emoji" aria-hidden="true">👋</span>
+                            <span>Hello, I'm Rohit Sharma</span>
+                        </p>
+
+                        <h1 id="hero-title" class="hero-title animate-fade-in" data-animation-delay="200">
+                            IT Project Manager Mobile And Web Expert
+                        </h1>
+
+                        <p class="hero-subtitle animate-fade-in" data-animation-delay="300">
+                            Delivering Complex Projects With Precision And Agility.
+                        </p>
+
+                        <p class="hero-description animate-fade-in" data-animation-delay="400">
+                           Experienced In Agile Methodologies, Risk Management, And Leading Cross Functional Teams To Deliver Exceptional Results On Time And Within Budget. "Pro In Mobile App Solution And Web"
+                        </p>
+
+                        <div class="hero-actions animate-fade-in" data-animation-delay="500">
+                            <a href="#projects" class="btn btn-primary btn-lg">
+                                <span>View Projects</span>
+                                <span class="btn-icon" aria-hidden="true">📂</span>
+                            </a>
+                            <a href="#contact" class="btn btn-outline btn-lg">
+                                <span>Get In Touch</span>
+                                <span class="btn-icon" aria-hidden="true">✉️</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-image animate-fade-in" data-animation-delay="400">
+                        <div class="image-container" data-tilt>
+                            <img src="https://i.ibb.co/zh1JRwbT/profile.png?w=500&h=500&fit=crop&crop=face"
+                                 alt="Rohit Sharma, IT Project Manager"
+                                 class="profile-image"
+                                 width="500" height="500"
+                                 fetchpriority="high"
+                                 loading="eager">
+                            <div class="image-glow" aria-hidden="true"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+                <span class="scroll-cue-text">Scroll</span>
+                <span class="scroll-cue-arrow" aria-hidden="true"></span>
+            </a>
+        </section>
+
+        <!-- ===================== ABOUT ===================== -->
+        <section class="about-section section" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <header class="section-header animate-on-scroll">
+                    <span class="section-badge">About Me</span>
+                    <h2 id="about-title" class="section-title">Passionate About Delivering Excellence</h2>
+                    <p class="section-description">
+                        With Over 6+ Years Of Experience In IT Project Management, I Specialize In Leading Complex Technical Projects From Conception To Completion. My Expertise Spans Agile Methodologies, Risk Management, Stakeholder Communication, And Team Leadership.
+                    </p>
+                </header>
+
+                <div class="achievements-grid animate-on-scroll">
+                    <article class="achievement-card">
+                        <div class="achievement-icon" aria-hidden="true">📈</div>
+                        <h3 class="achievement-title">15% Increase In Efficiency</h3>
+                        <p class="achievement-description">Developed And Managed Project Plans Resulting In A 15% Increase In Project Delivery Efficiency.</p>
+                    </article>
+
+                    <article class="achievement-card">
+                        <div class="achievement-icon" aria-hidden="true">🤝</div>
+                        <h3 class="achievement-title">90% Client Retention</h3>
+                        <p class="achievement-description">Developed And Maintained Strong Relationships With Clients, Resulting In A 90% Client Retention Rate.</p>
+                    </article>
+
+                    <article class="achievement-card">
+                        <div class="achievement-icon" aria-hidden="true">💼</div>
+                        <h3 class="achievement-title">Negotiation & Influencing</h3>
+                        <p class="achievement-description">Proficient In Negotiating With Stakeholders And Vendors To Influence Decisions In The Project's Best Interest.</p>
+                    </article>
+
+                    <article class="achievement-card">
+                        <div class="achievement-icon" aria-hidden="true">💰</div>
+                        <h3 class="achievement-title">Upselling & Cross-Selling</h3>
+                        <p class="achievement-description">Proven Ability To Enhance Sales Through Strategic Upselling And Cross-Selling To Elevate Profits.</p>
+                    </article>
+                </div>
+
+                <div class="timeline-section animate-on-scroll">
+                    <header class="timeline-header">
+                        <h3 class="timeline-title">Career Journey</h3>
+                        <p class="timeline-description">My Growth Story In IT Project Management</p>
+                    </header>
+
+                    <div class="timeline">
+                        <article class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-badge">2025 - Present</div>
+                                <h4 class="timeline-role">Associate Manager - Delivery</h4>
+                                <div class="timeline-company">TechChefz Digital Pvt.</div>
+                                <p class="timeline-desc">👉 Leveraging AI tools for performance tracking, reporting, and process optimization</p>
+<p class="timeline-desc">👉 Leading enterprise-scale digital solution delivery for Royal Enfield</p>
+<p class="timeline-desc">👉 Managing delivery of Ujjivan SFB's corporate website and stakeholder alignment</p>
+<p class="timeline-desc">👉 Driving AI-powered initiatives to improve operational efficiency and visibility</p>
+<p class="timeline-desc">👉 Managing cross-functional teams, vendors, and third-party integrations</p>
+<p class="timeline-desc">👉 Establishing governance frameworks for compliant and accountable delivery</p>
+<p class="timeline-desc">👉 Facilitating Agile ceremonies, sprint planning, and release management</p>
+<p class="timeline-desc">👉 Mitigating project risks, dependencies, and delivery blockers</p>
+<p class="timeline-desc">👉 Collaborating with leadership on roadmaps, priorities, and milestones</p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-badge">2023 - 2025</div>
+                                <h4 class="timeline-role">IT Project Manager</h4>
+                                <div class="timeline-company">Mobulous Technology Pvt.</div>
+                                <p class="timeline-desc">👉 Understanding Core Architecture And Diverse Product Range Within Designated</p>
+                                <p class="timeline-desc">👉 Managing End-To-End Delivery Processes Across Multiple Projects</p>
+                                <p class="timeline-desc">👉 Leading And Mentoring Teams To Ensure High-Quality Deliverables</p>
+                                <p class="timeline-desc">👉 Collaborating With Stakeholders To Finalize System/Project Requirements</p>
+                                <p class="timeline-desc">👉 Creating Project Plans, Estimating Costs, And Allocating Resources Effectively</p>
+                                <p class="timeline-desc">👉 Planning And Scheduling Sprints And Milestones With Client Alignment</p>
+                                <p class="timeline-desc">👉 Ensuring Team Availability And Assigning Tasks Based On Execution Plan</p>
+                                <p class="timeline-desc">👉 Identifying And Negotiating Client Change Requests Within Project Scope</p>
+                                <p class="timeline-desc">👉 Conducting Stand Ups, Reviews, And Demos For Transparent Progress Tracking</p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-badge">2020 - 2023</div>
+                                <h4 class="timeline-role">Sr. Project Coordinator Cum Android Developer</h4>
+                                <div class="timeline-company">Apporio Infolab Pvt.</div>
+                                <p class="timeline-desc">👉 Led Seamless Coordination For Multiple Initiatives Ensuring Timely Project Delivery</p>
+                                <p class="timeline-desc">👉 Leveraged Expertise To Drive Efficiency And Productivity In Project Coordination</p>
+                                <p class="timeline-desc">👉 Analysis Of Client Requirements Specifications And Outlining Suitable Solutions</p>
+                                <p class="timeline-desc">👉 Experience In Both Manual Testing And Software Development</p>
+                                <p class="timeline-desc">👉 Managed Cross Functional Teams Implemented Robust Methodologies</p>
+                                <p class="timeline-desc">👉 Cultivating Strong Relationships With New Clients While Maintaining Existing Ones</p>
+                                <p class="timeline-desc">👉 Collaborated With Stakeholders Addressing Challenges And Delivering Effective Solutions</p>
+                                <p class="timeline-desc">👉 Proven Track Record In Meeting Milestones Resource Management And Risk Mitigation</p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-badge">2018 - 2019</div>
+                                <h4 class="timeline-role">Project Trainee</h4>
+                                <div class="timeline-company">Smart Programming</div>
+                                <p class="timeline-desc">👉 Gained Hands-On Expertise In Core Java, Java Swing, And Servlet Development</p>
+                                <p class="timeline-desc">👉 Contributed To Android Application Development Using Java And Native Tools</p>
+                                <p class="timeline-desc">👉 Worked Closely With Core Team Members On End-To-End Development Tasks</p>
+                                <p class="timeline-desc">👉 Applied Object-Oriented Principles To Build Scalable And Efficient Solutions</p>
+                                <p class="timeline-desc">👉 Strengthened Problem-Solving Skills Through Real-World Project Implementation</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SKILLS ===================== -->
+        <section class="skills-section section" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <header class="section-header animate-on-scroll">
+                    <span class="section-badge">Skills & Expertise</span>
+                    <h2 id="skills-title" class="section-title">Technical Proficiency & Leadership Skills</h2>
+                    <p class="section-description">
+                        A Comprehensive Toolkit Built Through Years Of Hands-On Experience In Managing Complex IT Projects And Leading High-Performing Teams.
+                    </p>
+                </header>
+
+                <div class="skills-grid animate-on-scroll">
+                    <article class="skill-category">
+                        <header class="category-header">
+                            <div class="category-icon" aria-hidden="true">⚙️</div>
+                            <h3 class="category-title">Methodologies & Frameworks</h3>
+                        </header>
+                        <div class="skills-list">
+                            <div class="skill-item" data-level="95">
+                                <div class="skill-info">
+                                    <span class="skill-name">🚀 Agile/Scrum</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="90">
+                                <div class="skill-info">
+                                    <span class="skill-name">📋 Kanban</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="85">
+                                <div class="skill-info">
+                                    <span class="skill-name">💧 Waterfall</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="90">
+                                <div class="skill-info">
+                                    <span class="skill-name">👑 Hybrid (Agile-Waterfall Mix)</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-category">
+                        <header class="category-header">
+                            <div class="category-icon" aria-hidden="true">💻</div>
+                            <h3 class="category-title">Tools & Technologies</h3>
+                        </header>
+                        <div class="skills-list">
+                            <div class="skill-item" data-level="95">
+                                <div class="skill-info">
+                                    <span class="skill-name">🔧 Jira, Trello, Asana, Excel Sheet</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="90">
+                                <div class="skill-info">
+                                    <span class="skill-name">📊 Git, GitLab, Sourcetree, Bitbucket</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="88">
+                                <div class="skill-info">
+                                    <span class="skill-name">📝 Confluence, Basecamp, Google Doc.</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="85">
+                                <div class="skill-info">
+                                    <span class="skill-name">☁️ AWS, Mongo DB, SQL, Azure</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-category">
+                        <header class="category-header">
+                            <div class="category-icon" aria-hidden="true">👥</div>
+                            <h3 class="category-title">Soft Skills</h3>
+                        </header>
+                        <div class="skills-list">
+                            <div class="skill-item" data-level="95">
+                                <div class="skill-info">
+                                    <span class="skill-name">👥 Leadership & Team Management</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="98">
+                                <div class="skill-info">
+                                    <span class="skill-name">🗣️ Communication & Collaboration</span>
+                                    <span class="skill-percentage">98%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 98%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="92">
+                                <div class="skill-info">
+                                    <span class="skill-name">🧩 Problem-Solving & Decision-Making</span>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 92%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-level="88">
+                                <div class="skill-info">
+                                    <span class="skill-name">🤝 Adaptability & Time Management</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="--progress: 88%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="certifications-section animate-on-scroll">
+                    <header class="certifications-header">
+                        <h3 class="certifications-title">Education</h3>
+                        <p class="certifications-description center-text">Professional credentials that strengthen my expertise</p>
+                    </header>
+
+                    <div class="certifications-grid">
+                        <article class="certification-card">
+                            <div class="cert-icon" aria-hidden="true">🎓</div>
+                            <h4 class="cert-name">Bachelor of Technology in Computer Science and Engineering</h4>
+                            <div class="cert-org">Himachal Pradesh Technical University</div>
+                            <div class="cert-year">2020</div>
+                        </article>
+
+                        <article class="certification-card">
+                            <div class="cert-icon" aria-hidden="true">💼</div>
+                            <h4 class="cert-name">Master of Business Administration in Information Technology</h4>
+                            <div class="cert-org">Lovely Professional University</div>
+                            <div class="cert-year">2023</div>
+                        </article>
+
+                        <article class="certification-card">
+                            <div class="cert-icon" aria-hidden="true">👨‍💻</div>
+                            <h4 class="cert-name">The Project Management Course</h4>
+                            <div class="cert-org">Udemy</div>
+                            <div class="cert-year">2025</div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PROJECTS ===================== -->
+        <section class="projects-section section" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <header class="section-header animate-on-scroll">
+                    <span class="section-badge">Project Portfolio</span>
+                    <h2 id="projects-title" class="section-title">Transforming Ideas Into Reality</h2>
+                    <p class="section-description">
+                      A Showcase Of Successful Projects That Demonstrate My Ability To Deliver Complex Technical Solutions On Time And Within Budget.
+                    </p>
+                </header>
+
+                <div class="projects-grid animate-on-scroll">
+                    <article class="project-card" data-project="1" tabindex="0" role="button" aria-label="View details: iLine.ai">
+                        <div class="project-image">
+                            <img src="https://static.businessworld.in/iline_20250731125451_original_image_25.webp"
+                                 alt="iLine.ai"
+                                 loading="lazy" width="600" height="400">
+                            <div class="project-status">
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">iLine.ai</h3>
+                            <p class="project-description">Led the development and launch of iLine.ai, an EV logistics app streamlining electric vehicle deliveries.</p>
+                            <div class="project-tags">
+                                <span class="tag">EV Logistics</span>
+                                <span class="tag">Mobility</span>
+                                <span class="tag">Agile</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="meta-item">📅 06 months</span>
+                                <span class="meta-item">👥 14 members</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-project="2" tabindex="0" role="button" aria-label="View details: Apporio Taxi">
+                        <div class="project-image">
+                            <img src="https://play-lh.googleusercontent.com/irtlb5UTcppnAiFClloJCHS45uYlwhx1DwuERffNNmeuETVAgPC5VgD3HHNhvN9blDA"
+                                 alt="Apporio Taxi"
+                                 loading="lazy" width="600" height="400">
+                            <div class="project-status">
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Apporio Taxi</h3>
+                            <p class="project-description">Led the development and launch of a taxi booking app, optimizing ride management and driver-passenger experience.</p>
+                            <div class="project-tags">
+                                <span class="tag">Ride-Hailing</span>
+                                <span class="tag">Mobile App</span>
+                                <span class="tag">User Experience</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="meta-item">📅 08 months</span>
+                                <span class="meta-item">👥 14 members</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-project="3" tabindex="0" role="button" aria-label="View details: My AstroGuruji">
+                        <div class="project-image">
+                            <img src="https://play-lh.googleusercontent.com/OyZYmq8v5NncVCm_2f3jzWBMWu4Ens1yovnW0HCcMzQdPiefOoT6p_XvPZkzDIObFhGK=w7680-h4320-rw"
+                                 alt="ERP System Implementation project visualization"
+                                 loading="lazy" width="600" height="400">
+                            <div class="project-status">
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">My AstroGuruji</h3>
+                            <p class="project-description">Directed the launch of My AstroGuruji, an astrology app enabling instant chat and call sessions with verified astrologers.</p>
+                            <div class="project-tags">
+                                <span class="tag">Astrology App</span>
+                                <span class="tag">Chat/Call/Video Integration</span>
+                                <span class="tag">Integration</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="meta-item">📅 5 months</span>
+                                <span class="meta-item">👥 8 members</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-project="4" tabindex="0" role="button" aria-label="View details: RGHT NOW: Shopping & Services">
+                        <div class="project-image">
+                            <img src="https://play-lh.googleusercontent.com/tuUx-G4vuWLNpBOua3JqedI4WEpkPlQ70CI1P0e_HsDQI57JP20Fc7y5QEpq1gTT2LA=w832-h470-rw"
+                                 alt="IoT Analytics Platform project visualization"
+                                 loading="lazy" width="600" height="400">
+                            <div class="project-status"> <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">RGHT NOW: Shopping & Services</h3>
+                            <p class="project-description">Directed the development & Delivery of RGHT NOW, enabling users to shop and book local services seamlessly.</p>
+                            <div class="project-tags">
+                                <span class="tag">On-Demand Services</span>
+                                <span class="tag">E-Commerce</span>
+                                <span class="tag">Real-Time Tracking</span>
+                                <span class="tag">Agile Delivery</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="meta-item">📅 10 months</span>
+                                <span class="meta-item">👥 12 members</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-project="5" tabindex="0" role="button" aria-label="View details: Apporio Super App">
+                        <div class="project-image">
+                            <img src="https://cdn.prod.website-files.com/65b66de3a2664d1645e98af1/65c2750d9109502b3ebda2da_Image.webp"
+                                 alt="Cybersecurity Framework project visualization"
+                                 loading="lazy" width="600" height="400">
+                            <div class="project-status">
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Apporio Super App</h3>
+                            <p class="project-description">Oversaw Apporio Super App’s rollout, a SaaS-driven multi-service ecosystem enabling rapid business digitization.</p>
+                            <div class="project-tags">
+                                <span class="tag">SaaS Platform</span>
+                                <span class="tag">Multi-Service App</span>
+                                <span class="tag">Scalability</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="meta-item">📅 9 months</span>
+                                <span class="meta-item">👥 8 members</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-project="6" tabindex="0" role="button" aria-label="View details: AI-Powered Business Solution">
+                        <div class="project-image">
+                            <img src="https://i.ytimg.com/vi/7Wc0kaJrOks/maxresdefault.jpg"
+                                 alt="https://bi42.ai/"
+                                 loading="lazy" width="600" height="400">
+                            <div class="project-status">
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">AI-Powered Business Solution</h3>
+                            <p class="project-description">Managed delivery of a conversational analytics tool that lets users query enterprise data and gain instant insights.</p>
+                            <div class="project-tags">
+                                <span class="tag">AI/ML</span>
+                                <span class="tag">Business Intelligence</span>
+                                <span class="tag">Enterprise Solutions</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="meta-item">📅 4 months</span>
+                                <span class="meta-item">👥 8 members</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== RESUME ===================== -->
+        <section class="resume-section section" id="resume" aria-labelledby="resume-title">
+            <div class="container">
+                <header class="section-header animate-on-scroll">
+                    <span class="section-badge">Resume</span>
+                    <h2 id="resume-title" class="section-title">Professional Experience</h2>
+                    <p class="section-description">
+                        Download My Complete Resume To Explore My Background, Expertise, And Professional Journey In Detail.
+                    </p>
+                </header>
+
+                <div class="resume-container animate-on-scroll">
+                    <h3 class="resume-heading">Rohit Sharma - IT Project Manager</h3>
+                    <p class="resume-description">
+                        Comprehensive Overview Of My Professional Experience, Technical Skills, Certifications, And Achievements In IT Project Management. Includes Detailed Project Descriptions, Leadership Experience, And Educational Background.
+                    </p>
+
+                    <div class="resume-details">
+                        <div class="resume-preview">
+                            <div class="resume-mockup">
+                                <div class="resume-icon" aria-hidden="true">📄</div>
+                                <div class="resume-title">Resume</div>
+                                <div class="resume-format">PDF Format</div>
+                            </div>
+                        </div>
+                        <div class="resume-content">
+                            <div class="resume-stats">
+                                <div class="stat-item">
+                                    <div class="stat-label">Experience</div>
+                                    <div class="stat-values">6+ Years</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Projects</div>
+                                    <div class="stat-values">80+ Completed</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Qualification</div>
+                                    <div class="stat-values">MBA (IT), B.Tech </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Team Size</div>
+                                    <div class="stat-values">Up to 25 Members</div>
+                                </div>
+                            </div>
+
+                            <div class="resume-actions">
+                                <a class="btn btn-primary"
+                                   id="downloadResume"
+                                   href="https://drive.google.com/uc?export=download&id=1fiyQBx2EjGlOqg0mWj5z-LqYfhSQcd8N"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   download>
+                                    <span class="btn-icon" aria-hidden="true">📥</span>
+                                    <span>Download Resume</span>
+                                </a>
+                                <a class="btn btn-outline"
+                                   id="previewResume"
+                                   href="https://drive.google.com/file/d/1fiyQBx2EjGlOqg0mWj5z-LqYfhSQcd8N/view?usp=drivesdk"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <span class="btn-icon" aria-hidden="true">📋</span>
+                                    <span>Preview Resume</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="summary-stats animate-on-scroll">
+                    <div class="stat-card">
+                        <div class="stat-number">6+</div>
+                        <div class="stat-title">Years Experience</div>
+                        <div class="stat-desc">In IT Project Management</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-number">87M+</div>
+                        <div class="stat-title">Project Value</div>
+                        <div class="stat-desc">Successfully Delivered</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-number">96%</div>
+                        <div class="stat-title">Success Rate</div>
+                        <div class="stat-desc">On-Time Delivery</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== TESTIMONIALS ===================== -->
+        <section class="testimonials-section section" id="testimonials" aria-labelledby="testimonials-title">
+            <div class="container">
+                <header class="section-header animate-on-scroll">
+                    <span class="section-badge">Testimonials</span>
+                    <h2 id="testimonials-title" class="section-title">What Colleagues Say</h2>
+                    <p class="section-description">
+                       Feedback From Team Members, Stakeholders, And Clients I’ve Had The Pleasure Of Working With.
+                    </p>
+                </header>
+
+                <div class="testimonials-grid animate-on-scroll">
+                    <article class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <div class="quote-icon" aria-hidden="true">💬</div>
+                            <blockquote class="testimonial-text">
+                                Rohit is a hardworking professional with strong logical and analytical skills, patience, and persistence. He is diligent in handling complex projects and is excellent at managing crises. His 'never give up' attitude truly sets him apart.
+
+Rohit is also a great leader, respected by both clients and team members for his deep knowledge and creative ideas. He is one of the best technical managers I've worked with, and I would highly recommend him to any organization looking for a capable and innovative leader.
+                            </blockquote>
+                        </div>
+
+                        <footer class="testimonial-author">
+                            <img src="https://media.licdn.com/dms/image/v2/C5603AQGlUDZ9w_XACA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1599848619778?e=1783555200&v=beta&t=eoi8ciP8TlT95i8YEU9ndXE3BLlqtEzh72MErf6Sy3g"
+                                 alt="Girish Nailwal"
+                                 class="author-image"
+                                 loading="lazy" width="150" height="150">
+
+                            <div class="author-info">
+                                <div class="author-name">Girish Nailwal</div>
+                                <div class="author-role">Head of Technology | Head of Operations</div>
+                                <div class="author-company">Mobulous Technologies</div>
+                            </div>
+
+                            <div class="rating" aria-label="5 star rating">
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <div class="quote-icon" aria-hidden="true">💬</div>
+                            <blockquote class="testimonial-text">
+                                What impressed me most was his structured approach in driving projects through Agile methodology, his skill in team building, and his proactive handling of risks. Rohit played a key role in shaping the product outcome through his involvement in design discussions, debugging, and timely issue resolution. His stakeholder management and ability to bring clarity in complex situations were invaluable for the project’s success.
+                            </blockquote>
+                        </div>
+
+                        <footer class="testimonial-author">
+                            <img src="https://media.licdn.com/dms/image/v2/D5603AQEEw32mQXE46g/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1727959401539?e=1783555200&v=beta&t=A9xEs6iup64xLJ1liWT9eHJYwgp6Yx3xyRluAsWTWsQ"
+                                 alt="Arun Kumar Tiwari"
+                                 class="author-image"
+                                 loading="lazy" width="150" height="150">
+
+                            <div class="author-info">
+                                <div class="author-name">Arun Kumar Tiwari</div>
+                                <div class="author-role">Technical Consultant</div>
+                                <div class="author-company">Iline.ai</div>
+                            </div>
+
+                            <div class="rating" aria-label="5 star rating">
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <div class="quote-icon" aria-hidden="true">💬</div>
+                            <blockquote class="testimonial-text">
+                                One of the best team player I have ever worked with. Rohit has a stunning skill set in analyzing data and project management. We have been working with many projects and successfully won the clients satisfaction.
+                            </blockquote>
+                        </div>
+
+                        <footer class="testimonial-author">
+                            <img src="https://media.licdn.com/dms/image/v2/D5635AQHXuiZOet53bQ/profile-framedphoto-shrink_800_800/profile-framedphoto-shrink_800_800/0/1720682260403?e=1782716400&v=beta&t=c8QijBu_gsCubc0FuFm-0ClGsABedf56wY0SNULQagY"
+                                 alt="Bhawna Goyal"
+                                 class="author-image"
+                                 loading="lazy" width="150" height="150">
+
+                            <div class="author-info">
+                                <div class="author-name">Bhawna Goyal</div>
+                                <div class="author-role">Associate Project</div>
+                                <div class="author-company">Cognizant</div>
+                            </div>
+
+                            <div class="rating" aria-label="5 star rating">
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <div class="quote-icon" aria-hidden="true">💬</div>
+                            <blockquote class="testimonial-text">
+                                Working with Rohit has been an absolute delight! He's always punctual, super organized, and manages projects with a calm and confident approach. His ability to keep things on track while supporting the team makes him a truly reliable PM. Any team would be lucky to have him! 😊
+                            </blockquote>
+                        </div>
+
+                        <footer class="testimonial-author">
+                            <img src="https://media.licdn.com/dms/image/v2/D5603AQH4X6v17-j2xg/profile-displayphoto-crop_800_800/B56Z7OprQkGgAM-/0/1781583492718?e=1783555200&v=beta&t=gbTXD_tiBlIRHgk4z73v8ykpXzI6D6uyVC4K5t-qb8Q"
+                                 alt="Preeti Mishra"
+                                 class="author-image"
+                                 loading="lazy" width="150" height="150">
+
+                            <div class="author-info">
+                                <div class="author-name">Preeti Mishra</div>
+                                <div class="author-role">Senior Executive Human Resources</div>
+                                <div class="author-company">Mobulous Technologies</div>
+                            </div>
+
+                            <div class="rating" aria-label="5 star rating">
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                                <span class="star filled" aria-hidden="true">⭐</span>
+                            </div>
+                        </footer>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section class="contact-section section" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-header animate-on-scroll">
+                    <span class="section-badge">Get In Touch</span>
+                    <h2 id="contact-title" class="section-title">Let's Work Together</h2>
+                    <p class="section-description">
+                        Ready To Take Your Next Project To The Next Level? I'd Love To Hear About Your Challenges And Discuss How We Can Achieve Your Goals Together.
+                    </p>
+                </header>
+
+                <div class="contact-content animate-on-scroll">
+                    <div class="contact-info-section">
+                        <div class="contact-info-card">
+                            <h3 class="contact-info-title">Contact Information</h3>
+
+                            <div class="contact-methods">
+                                <a href="mailto:rohitsharmar877@gmail.com" class="contact-method">
+                                    <div class="contact-icon">
+                                        <span aria-hidden="true">📧</span>
+                                    </div>
+                                    <div class="contact-details">
+                                        <div class="contact-label">Email</div>
+                                        <div class="contact-value">rohitsharmar877@gmail.com</div>
+                                    </div>
+                                </a>
+
+                                <a href="tel:+917018402105" class="contact-method">
+                                    <div class="contact-icon">
+                                        <span aria-hidden="true">📱</span>
+                                    </div>
+                                    <div class="contact-details">
+                                        <div class="contact-label">Phone</div>
+                                        <div class="contact-value">+91 7018402105</div>
+                                    </div>
+                                </a>
+
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <span aria-hidden="true">📍</span>
+                                    </div>
+                                    <div class="contact-details">
+                                        <div class="contact-label">Location</div>
+                                        <div class="contact-value">India</div>
+                                    </div>
+                                </div>
+
+                                <a href="https://in.linkedin.com/in/rohit-sharma-itprojectmanager" class="contact-method" target="_blank" rel="noopener noreferrer">
+                                    <div class="contact-icon">
+                                        <span aria-hidden="true">🔗</span>
+                                    </div>
+                                    <div class="contact-details">
+                                        <div class="contact-label">LinkedIn</div>
+                                        <div class="contact-value">linkedin.com/in/rohit-sharma-itprojectmanager</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="availability-card1">
+                            <h3 class="availability-title">Availability</h3>
+
+                            <div class="availability-info">
+                                <div class="availability-item">
+                                    <span class="availability-icon" aria-hidden="true">🕒</span>
+                                    <div>
+                                        <div class="availability-label">Response Time</div>
+                                        <div class="availability-value">Usually within 4-6 hours</div>
+                                    </div>
+                                </div>
+
+                                <div class="availability-item">
+                                    <span class="availability-icon" aria-hidden="true">🌍</span>
+                                    <div>
+                                        <div class="availability-label">Timezone</div>
+                                        <div class="availability-value">India Standard Time (IST)</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="current-status">
+                                <div class="status-header">
+                                    <span class="status-label">Current Status</span>
+                                    <span class="status-badge available">Available for Projects</span>
+                                </div>
+                                <p class="status-description">
+                                    Open to discussing new opportunities and collaborations, exploring innovative projects, and contributing to impactful initiatives that drive business growth and digital transformation. Always eager to connect with forward-thinking teams and organizations where I can leverage my expertise to deliver value, foster innovation, and lead projects to success.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo" aria-label="Rohit Sharma">
+                            <span class="logo-icon">RS</span>
+                        </div>
+                        <span class="brand-name">Rohit Sharma</span>
+                    </div>
+
+                    <p class="footer-description">
+                        IT Project Manager specializing in delivering complex technical projects with precision and agility.
+                        Passionate about leading teams and driving digital transformation.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="https://in.linkedin.com/in/rohit-sharma-itprojectmanager" class="social-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <span aria-hidden="true">💼</span>
+                            <span class="sr-only">LinkedIn</span>
+                        </a>
+                        <a href="https://wa.me/917018402105" class="social-link" title="WhatsApp" target="_blank" rel="noopener noreferrer">
+                            <span aria-hidden="true">📱</span>
+                            <span class="sr-only">WhatsApp</span>
+                        </a>
+                        <a href="mailto:rohitsharmar877@gmail.com" class="social-link" title="Email">
+                            <span aria-hidden="true">📧</span>
+                            <span class="sr-only">Email</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-nav">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#about" class="footer-link">About</a></li>
+                        <li><a href="#skills" class="footer-link">Skills</a></li>
+                        <li><a href="#projects" class="footer-link">Projects</a></li>
+                        <li><a href="#resume" class="footer-link">Resume</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-heading">Get In Touch</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">📧 rohitsharmar877@gmail.com</div>
+                        <div class="contact-item">📱 +91 7018402105</div>
+                        <div class="contact-item">📍 India </div>
+                        <div class="contact-item">🕒 Available for projects</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <span>© 2025 Rohit Sharma. Built with</span>
+                    <span class="heart" aria-hidden="true">❤️</span>
+                    <span>and passion</span>
+                </div>
+
+                <div class="footer-controls">
+                    <button class="theme-toggle" id="footerThemeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+                        <span class="theme-icon sun-icon" aria-hidden="true">☀️</span>
+                        <span class="theme-icon moon-icon" aria-hidden="true">🌙</span>
+                    </button>
+
+                    <button class="scroll-top" id="scrollToTop" type="button" aria-label="Scroll to top" title="Scroll to top">
+                        <span aria-hidden="true">↑</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== PROJECT MODAL ===================== -->
+    <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2 id="modalTitle" class="modal-title">Project Details</h2>
+                <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">
+                    <span aria-hidden="true">✕</span>
+                </button>
+            </div>
+
+            <div class="modal-content" id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="portfolio.js?v=2" defer></script>
+</body>
+</html>
